@@ -44,7 +44,7 @@ struct ContentView: View {
     var body: some View {
         ZStack {
             VStack(spacing: 20) {
-                Text("Performant WebView Demo")
+                Text("Instant WebView Demo")
                     .font(.largeTitle)
                     .fontWeight(.bold)
                 
